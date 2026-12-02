@@ -1,6 +1,6 @@
 ## EXPERIMENT NO. 1 – VERIFICATION OF KIRCHHOFF'S LAWS
 
-| **Name:** |  | **Reg. No.:** |  |
+| **Name:** | Sanjana R D | **Reg. No.:** |  |
 |---|---|---|---|
 | **Date:** | | **Batch / Section:** | |
 
