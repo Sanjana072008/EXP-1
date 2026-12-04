@@ -2,7 +2,7 @@
 
 | **Name:** | Sanjana R D | **Reg. No.:** | 26003854 |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** |22/11/2026 | **Batch / Section:** |26ODJ121 |
 
 ---
 
