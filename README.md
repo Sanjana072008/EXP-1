@@ -69,16 +69,15 @@ b. To verify Kirchhoff's Current Law (KCL) for the given circuit.
 Build the KVL and KCL circuits in Proteus using the same resistor values and supply voltage as the hardware circuit. Place DC voltmeters and DC ammeters from the Virtual Instruments mode, run the simulation, and paste a screenshot showing the meter readings for each circuit.
 
 ### A. KVL simulation
+<img width="1172" height="709" alt="Screenshot 2026-09-30 162044" src="https://github.com/user-attachments/assets/454364b0-00f9-4b5c-add7-e39a7d382a58" />
 
-*[ Paste the Proteus KVL simulation screenshot here ]*
 
-**Figure 3:** Proteus simulation of KVL circuit
+
 
 ### B. KCL simulation
+<img width="1920" height="1080" alt="Screenshot (13)" src="https://github.com/user-attachments/assets/256c4101-2c8f-45f8-8d3e-94b5fbb7dd0d" />
 
-*[ Paste the Proteus KCL simulation screenshot here ]*
 
-**Figure 4:** Proteus simulation of KCL circuit
 
 ## OBSERVATION AND TABULATION
 
